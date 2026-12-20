@@ -15,17 +15,22 @@ To write a Python program that filters out and returns all elements from a list 
 
 ## 🧾 Program
 ```
-numbers = [10, 20, 30, 40, 50]
+import re
 
-total = sum(numbers)
+l1 = []
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
 
-print("List:", numbers)
-print("Sum of all elements:", total)
+for i in items:
+    if not re.search(r"e", i):
+        l1.append(i)
+
+print("Original list:", items)
+print("Words without 'e':", l1)
 ```
 ## Output
 ```
-List: [10, 20, 30, 40, 50]
-Sum of all elements: 150
+Original list: ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+Words without 'e': ['goal', 'sit']
 ```
 ## Result
 Successfully solved.

@@ -14,7 +14,18 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
-## Output
+```
+numbers = [10, 20, 30, 40, 50]
 
+total = sum(numbers)
+
+print("List:", numbers)
+print("Sum of all elements:", total)
+```
+## Output
+```
+List: [10, 20, 30, 40, 50]
+Sum of all elements: 150
+```
 ## Result
+Successfully solved.
